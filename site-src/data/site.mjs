@@ -4,9 +4,9 @@ export default {
   url: 'https://berkoguzz.github.io',
   name: 'MBO Studio',
   updated: '2026-12-18',
-  developerName: null,      // legal name of the person/company that publishes the apps
-  contactEmail: null,       // public e-mail for support, privacy and account-deletion requests
-  governingLaw: null,       // jurisdiction for the terms of use (e.g. country / city)
-  deletionDays: null,       // days within which an account-deletion request is completed
-  admobPublisherId: null,   // 'pub-0000000000000000' from AdMob > Settings > Account information
+  developerName: 'Mustafa Berk Oğuz',      // legal name of the person/company that publishes the apps
+  contactEmail: 'allrandommapps@gmail.com',       // public e-mail for support, privacy and account-deletion requests
+  governingLaw: { tr: 'Türkiye Cumhuriyeti', en: 'the Republic of Türkiye' },       // jurisdiction for the terms of use (e.g. country / city)
+  deletionDays: 30,       // days within which an account-deletion request is completed
+  admobPublisherId: 'pub-1846371618282692',   // 'pub-0000000000000000' from AdMob > Settings > Account information
 };

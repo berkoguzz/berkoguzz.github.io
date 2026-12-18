@@ -13,11 +13,12 @@ for (const a of apps) content[a.id] = (await import(pathToFileURL(join(here, `co
 
 const missing = new Set();
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const LABEL = { developer: ['developerName', 'Geliştirici / yayımcı adı', 'Developer / publisher name'], email: ['contactEmail', 'İletişim e-postası', 'Contact e-mail'], law: ['governingLaw', 'Uygulanacak hukuk', 'Governing law'], days: ['deletionDays', 'Silme süresi (gün)', 'Deletion period (days)'] };
+const LABEL = { developer: ['developerName', 'Geliştirici / yayımcı adı', 'Developer / publisher name'], email: ['contactEmail', 'İletişim e-postası', 'Contact e-mail'], brandnote: ['governingLaw', '', ''], law: ['governingLaw', 'Uygulanacak hukuk', 'Governing law'], days: ['deletionDays', 'Silme süresi (gün)', 'Deletion period (days)'] };
 const sub = (s, lang) => s.replace(/\{\{(\w+)\}\}/g, (_, k) => {
+  if (k === 'brandnote') return lang === 'tr' ? 'bireysel geliştirici markası, tescilli şirket değil' : 'individual developer brand, not a registered company';
   const [key, tr, en] = LABEL[k]; const v = site[key];
   if (v === null || v === undefined || v === '') { missing.add(key); return `\u0001M${lang === 'tr' ? tr : en}\u0002`; }
-  return k === 'email' ? `\u0001E${v}\u0002` : String(v);
+  if (k === 'email') return `\u0001E${v}\u0002`; return typeof v === 'object' ? v[lang] : String(v);
 });
 // tiny markdown: **bold**, [text](url), "- " lists, "1. " lists, paragraphs
 function inline(s) {
@@ -83,7 +84,7 @@ ${body}
 <footer class="foot"><div class="wrap">
   <div class="foot-row"><a class="brand" href="${rel}index.html"><img src="${rel}assets/img/logo.svg" alt="" width="28" height="28"><span>MBO Studio</span></a>
   <nav class="foot-nav" aria-label="Legal">${apps.map(a => `<span class="fg"><b>${esc(a.name)}</b>${a.pages.map(p => `<a href="${rel}${a.id}/${p}.html">${u(p)}</a>`).join('')}</span>`).join('')}</nav></div>
-  <p class="small">© ${new Date().getFullYear()} MBO Studio · ${contact} · ${bi('Bu site çerez, analiz veya reklam kullanmaz.', 'This site uses no cookies, analytics or ads.')}</p>
+  <p class="small">© ${new Date().getFullYear()} MBO Studio — ${bi('Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; kayıtlı bir şirket değildir.', 'an individual developer brand of Mustafa Berk Oğuz; not a registered company.')} · ${contact} · ${bi('Bu site çerez, analiz veya reklam kullanmaz.', 'This site uses no cookies, analytics or ads.')}</p>
 </div></footer>
 <script src="${rel}assets/js/site.js" defer></script>
 </body></html>`;
@@ -106,9 +107,9 @@ function appCard(a, rel) {
 function home() {
   const mail = site.contactEmail ? `<a class="btn primary" href="mailto:${esc(site.contactEmail)}">${esc(site.contactEmail)}</a>` : '<mark class="missing">[iletişim e-postası eksik / contact e-mail missing]</mark>';
   const body = `<section class="hero"><div class="wrap hero-in">
-  <p class="eyebrow reveal">${bi('Bağımsız yazılım stüdyosu', 'Independent software studio')}</p>
+  <p class="eyebrow reveal">${bi('Bireysel geliştirici markası', 'Individual developer brand')}</p>
   <h1 class="reveal">${bi('Sade, hızlı ve <span class="grad">gizliliğe saygılı</span> mobil uygulamalar.', 'Simple, fast and <span class="grad">privacy-respecting</span> mobile apps.')}</h1>
-  <p class="lead reveal">${bi('MBO Studio, günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerin önce senin cihazında kalır.', 'MBO Studio builds small, carefully made Android apps for everyday life. Your data stays on your device first.')}</p>
+  <p class="lead reveal">${bi('MBO Studio, Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerin önce senin cihazında kalır.', 'MBO Studio is the individual developer brand of Mustafa Berk Oğuz and builds small, carefully made Android apps for everyday life. Your data stays on your device first.')}</p>
   <div class="actions reveal"><a class="btn primary" href="#apps">${bi('Uygulamaları keşfet', 'Explore the apps')}</a><a class="btn ghost" href="#contact">${u('contact')}</a></div>
   <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
 </div></section>
