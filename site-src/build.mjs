@@ -109,7 +109,7 @@ function home() {
   const body = `<section class="hero"><div class="wrap hero-in">
   <p class="eyebrow reveal">${bi('Bireysel geliştirici markası', 'Individual developer brand')}</p>
   <h1 class="reveal">${bi('Sade, hızlı ve <span class="grad">gizliliğe saygılı</span> mobil uygulamalar.', 'Simple, fast and <span class="grad">privacy-respecting</span> mobile apps.')}</h1>
-  <p class="lead reveal">${bi('MBO Studio, Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerin önce senin cihazında kalır.', 'MBO Studio is the individual developer brand of Mustafa Berk Oğuz and builds small, carefully made Android apps for everyday life. Your data stays on your device first.')}</p>
+  <p class="lead reveal">${bi('MBO Studio, Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerinin nasıl işlendiğini şeffaf şekilde açıklıyoruz.', 'MBO Studio is the individual developer brand of Mustafa Berk Oğuz and builds small, carefully made Android apps for everyday life. We explain transparently how your data is processed.')}</p>
   <div class="actions reveal"><a class="btn primary" href="#apps">${bi('Uygulamaları keşfet', 'Explore the apps')}</a><a class="btn ghost" href="#contact">${u('contact')}</a></div>
   <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
 </div></section>
