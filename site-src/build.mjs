@@ -138,7 +138,7 @@ function docPage(a, kind) {
   const c = content[a.id][kind];
   const sections = (lang) => c[lang].sections.map(([h, b], i) => `<section class="doc-sec"><h2>${i + 1}. ${esc(h)}</h2>${md(b, lang)}</section>`).join('');
   const faq = (lang) => `<p class="lead-sm">${md(c[lang].intro, lang)}</p><h2>${UI[lang].faq}</h2>` + c[lang].faq.map(([q, an]) => `<details class="faq"><summary>${esc(q)}</summary>${md(an, lang)}</details>`).join('');
-  const inner = (lang) => `<h1>${esc(c[lang].title)}</h1>${kind === 'support' ? '' : `<p class="small">${UI[lang].updated}: ${site.updated}</p>`}${kind === 'support' ? faq(lang) : sections(lang)}`;
+  const inner = (lang) => `<h1>${esc(c[lang].title)}</h1>${kind === 'support' ? '' : `<p class="small">${UI[lang].updated}: ${a.updated || site.updated}</p>`}${kind === 'support' ? faq(lang) : sections(lang)}`;
   const body = `<article class="doc"><div class="wrap narrow">
   <p class="crumb"><a href="../index.html#${a.id}">← ${esc(a.name)}</a> · <img src="../${a.icon}" alt="" width="20" height="20"></p>
   ${biBlock(inner('tr'), inner('en'))}

@@ -2,15 +2,15 @@
 // status: 'preparing' (not on Google Play yet) | 'live' (needs playUrl). Never mark an app 'live' before it really is.
 export default [
   {
-    id: 'kazavakti', name: 'Kaza Vakti', status: 'preparing', playUrl: null, packageId: 'com.kazavakti.app',
+    id: 'kazavakti', updated: '2026-12-19', name: 'Kaza Vakti', status: 'preparing', playUrl: null, packageId: 'com.kazavakti.app',
     icon: 'assets/img/kazavakti-icon.png', feature: 'assets/img/kazavakti-feature.png',
     tagline: { tr: 'Kaza namazı borcunu sakin ve düzenli takip et.', en: 'Track your missed prayers calmly and neatly.' },
     desc: {
-      tr: 'Beş vakit ve vitir için kaza borcunu gir, her kıldığında tek dokunuşla düş. Namaz vakitlerini gör, hedef koy, ilerlemeni takvimde izle. Hesap gerekmez; verilerin cihazında kalır.',
-      en: 'Enter your missed-prayer debt for the five daily prayers and witr, and tick them off with one tap. See prayer times, set goals and follow your progress on a calendar. No account needed; your data stays on your device.' },
+      tr: 'Beş vakit ve vitir için kaza borcunu gir, her kıldığında tek dokunuşla düş. Namaz vakitlerini gör, hedef koy, ilerlemeni takvimde izle. Hesap gerekmez; namaz kayıtların cihazında saklanır.',
+      en: 'Enter your missed-prayer debt for the five daily prayers and witr, and tick them off with one tap. See prayer times, set goals and follow your progress on a calendar. No account needed; your prayer records are stored on your device.' },
     points: {
-      tr: ['Hesap yok, kayıtlar yalnızca cihazında', 'Çevrimdışı şehir veritabanı, isteğe bağlı yaklaşık konum', '14 dil ve sağdan sola diller için tam destek', 'JSON ile yedekle ve geri yükle'],
-      en: ['No account; records stay on your device', 'Offline city database, optional approximate location', '14 languages incl. full right-to-left support', 'Back up and restore as JSON'] },
+      tr: ['Hesap yok, namaz kayıtların cihazında saklanır', 'Çevrimdışı şehir veritabanı, isteğe bağlı yaklaşık konum', '14 dil ve sağdan sola diller için tam destek', 'JSON ile yedekle ve geri yükle'],
+      en: ['No account; prayer records stored on your device', 'Offline city database, optional approximate location', '14 languages incl. full right-to-left support', 'Back up and restore as JSON'] },
     pages: ['privacy', 'terms', 'support'],
   },
   {
