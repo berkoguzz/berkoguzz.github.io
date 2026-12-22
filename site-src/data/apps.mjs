@@ -23,6 +23,6 @@ export default [
     points: {
       tr: ['Hesap olmadan da tamamen çalışır, çevrimdışı kullanılabilir', 'Eşleşince iki telefonda ortak testler ve eşitleme', 'Partner cevapları, ikiniz de bitirmeden gösterilmez', 'Uygulama içinden hesabını ve verilerini silebilirsin'],
       en: ['Works fully without an account, also offline', 'Shared quizzes and sync on two phones once paired', 'Your partner\'s answers stay hidden until you both finish', 'Delete your account and data from inside the app'] },
-    pages: ['privacy', 'terms', 'support', 'delete-account'],
+    pages: ['privacy', 'terms', 'support', 'delete-account', 'child-safety'],
   },
 ];

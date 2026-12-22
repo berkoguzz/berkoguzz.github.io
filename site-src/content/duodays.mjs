@@ -61,6 +61,27 @@ export default {
       ['Contact and governing law', '{{developer}} (MBO Studio, {{brandnote}}) – {{email}}. These terms are governed by the law of {{law}}; users\' mandatory consumer and data protection rights remain unaffected. DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and MBO Studio are names used by Mustafa Berk Oğuz (individual developer).'],
     ] },
   },
+  'child-safety': {
+    updated: '2026-12-22',
+    tr: { title: 'DuoDays – Çocuk Güvenliği Standartları', sections: [
+      ['Yayıncı', 'DuoDays (com.mbostudio.duodays), AllRandomApps (MBO Studio) tarafından yayımlanır.'],
+      ['Yaklaşımımız', 'DuoDays, 18 yaş ve üzeri yetişkin çiftler için tasarlanmıştır; çocuklara yönelik değildir. Çocukların cinsel istismarı ve sömürüsü (CSAE) ile çocuk cinsel istismarı materyaline (CSAM) karşı **sıfır tolerans** uygularız.'],
+      ['Uygulamanın yapısı', '- Herkese açık profil, akış, kullanıcı arama, topluluk ya da yabancılarla mesajlaşma yoktur.\n- Kullanıcı yalnızca davet kodunu kendisinin paylaştığı tek bir partnerle eşleşir; eşleşme için hesap gerekir.\n- Eşitlenen fotoğraflar, notlar ve cevaplar yalnızca bu eşleşmiş çift içindir; başka kullanıcılara gösterilmez.\n- 18+ “Yakınlık” soruları varsayılan olarak kapalıdır ve yalnızca kullanıcı 18 yaşından büyük olduğunu onaylarsa açılır.'],
+      ['Yasak içerik ve davranış', 'CSAE ya da CSAM içeren, yayan veya teşvik eden her türlü içerik ve davranış yasaktır. Böyle bir durum tespit edilirse ilgili hesap kalıcı olarak kapatılır ve sunucularımızdaki içerik silinir; yasanın saklanmasını zorunlu kıldığı kayıtlar korunur.'],
+      ['Bildirim', 'Çocuk güvenliğiyle ilgili bir endişeni {{email}} adresine bildirebilirsin. Bu adres uygulamada **Profil → Gizlilik Politikası** sayfasında da yer alır. Bildirimler en geç 72 saat içinde incelenir. **E-postana istismar materyalini ekleme veya iletme**; olanı yazıyla anlatman yeterlidir. Bir çocuk şu anda tehlikedeyse önce yerel acil yardım hattını ara.'],
+      ['Yasal uyum', 'CSAM tespit edilmesi hâlinde ilgili yasal yükümlülüklere uyarız ve yetkili ulusal ya da bölgesel makamlara (örneğin Türkiye’de ilgili emniyet birimlerine, uluslararası olarak NCMEC’e) bildiririz.'],
+      ['İletişim sorumlusu', 'AllRandomApps – {{email}}'],
+    ] },
+    en: { title: 'DuoDays – Child Safety Standards', sections: [
+      ['Publisher', 'DuoDays (com.mbostudio.duodays) is published by AllRandomApps (MBO Studio).'],
+      ['Our approach', 'DuoDays is designed for adult couples aged 18 and over; it is not directed at children. We have **zero tolerance** for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM).'],
+      ['How the app works', '- There are no public profiles, feeds, user search, communities or messaging with strangers.\n- A user can only pair with one partner, with whom they share their own invite code; pairing requires an account.\n- Synced photos, notes and answers are for that paired couple only; they are not shown to other users.\n- The 18+ “Intimacy” questions are off by default and open only after the user confirms they are over 18.'],
+      ['Prohibited content and conduct', 'Any content or behaviour that contains, spreads or encourages CSAE or CSAM is prohibited. If we identify it, the account is permanently closed and the content on our servers is deleted; records that the law requires us to keep are preserved.'],
+      ['Reporting', 'You can report a child safety concern to {{email}}. The address is also shown in the app under **Profile → Privacy policy**. Reports are reviewed within 72 hours at the latest. **Do not attach or forward abuse material**; describing what happened is enough. If a child is in immediate danger, contact your local emergency services first.'],
+      ['Legal compliance', 'If CSAM is identified we comply with the applicable legal obligations and report it to the competent national or regional authorities (for example the relevant police units in Türkiye, and NCMEC internationally).'],
+      ['Contact person', 'AllRandomApps – {{email}}'],
+    ] },
+  },
   support: {
     tr: { title: 'DuoDays – Destek', intro: 'Bir sorun mu yaşıyorsun ya da bir öneri mi var? Bize yaz: {{email}}. Profil\'in altında yazan sürüm satırını ve Android sürümünü belirtirsen daha hızlı yardımcı olabiliriz. **E-postana cevaplarını, anılarını, fotoğraflarını veya şifreni ekleme; şifreni asla istemeyiz.**', faq: [
       ['Hesap açmak zorunda mıyım?', 'Hayır. Hesap yalnızca partnerinle eşleşip iki telefon arasında eşitleme için gerekir. Hesapsız tüm temel özellikler çevrim dışı çalışır.'],
