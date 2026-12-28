@@ -26,7 +26,7 @@ export default [
     pages: ['privacy', 'terms', 'support', 'delete-account', 'child-safety'],
   },
   {
-    id: 'kizilliman', updated: '2026-12-28', name: 'Kızıl Liman', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
+    id: 'kizilliman', updated: '2026-12-28', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
     icon: 'assets/img/kizilliman-icon.svg', feature: null,
     shots: [
       ['assets/img/kizilliman-1.png', 'Ares Ovası üssü', 'Base on Ares Plain'],
@@ -35,7 +35,7 @@ export default [
       ['assets/img/kizilliman-4.png', 'Sera Hasadı etkinliği', 'Greenhouse Harvest event'],
       ['assets/img/kizilliman-5.png', 'Menajer kartları', 'Manager cards'],
     ],
-    tagline: { tr: 'Mars’ta küçük bir üs kur, adım adım koloniye dönüştür. (İngilizce adı: Red Harbor)', en: 'Build a small base on Mars and grow it into a colony. (Red Harbor)' },
+    tagline: { tr: 'Mars’ta küçük bir üs kur, adım adım koloniye dönüştür.', en: 'Build a small base on Mars and grow it into a colony.' },
     desc: {
       tr: 'Dikey oynanan bir idle tycoon oyunu. Su çıkar, depola, sat; odaları kur ve yükselt, menajer ata, yeni bölümlerde büyümeye devam et. Kazancın sen yokken de bir süre birikir.',
       en: 'A portrait-mode idle tycoon game. Drill water, store it, sell it; build and upgrade rooms, assign managers and keep growing in new chapters. Your base keeps earning for a while when you are away.' },
