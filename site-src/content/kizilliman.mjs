@@ -1,5 +1,5 @@
-// Texts for Lumi: Mars Colony Tycoon. Describes the pre-release build: offline, no ad or billing SDK yet.
-// Update privacy + terms in the SAME release that adds real ads, purchases, accounts or analytics.
+// Texts for Lumi: Mars Colony Tycoon. Describes the release build: AdMob ads, UMP consent, Google Play in-app purchases.
+// DRAFT until the owner approves the legal text. Publish together with the release that ships ads and purchases.
 export default {
   details: {
     tr: { title: 'Lumi: Mars Colony Tycoon – Oyun hakkında', sections: [
@@ -9,7 +9,7 @@ export default {
       ['Etkinlikler', 'Toz Fırtınası, Kristal Avı, Sera Hasadı, Meteor Yağmuru, Güneş Şenliği ve Kayıp Sinyal. Her birinin ayrı haritası, menajerleri, ödülleri ve sıralaması vardır. **Sıralamadaki diğer oyuncular gerçek kişiler değil, bilgisayar kontrollü rakiplerdir.**'],
       ['Menajerler ve sandıklar', 'Menajer kartları sandıklardan çıkar. Kartların nadirliği farklıdır ve sandığın içeriği rastgeledir.'],
       ['Yokken kazanç', 'Oyunu kapattığında üs bir süre daha kazanır: başlangıçta en fazla 2 saat ve %50 oran. Elmasla 12 saate ve %100’e kadar yükseltilebilir.'],
-      ['Reklam ve satın alma', 'Zorunlu reklam yoktur. Yayın sürümünde isteğe bağlı ödüllü reklam ve uygulama içi satın alma planlanmaktadır; şu an gerçek reklam veya ödeme sistemi bağlı değildir.'],
+      ['Reklam ve satın alma', 'Oyun reklam içerir: bölüm aralarında geçiş reklamı ve ek ödül için isteğe bağlı ödüllü reklam. Uygulama içi satın alma (elmas paketleri) vardır.'],
       ['Durum', 'Oyun geliştirme aşamasındadır ve henüz Google Play’de değildir. Görseller geliştirme sürümünden alınmıştır; yayında değişiklik olabilir.'],
     ] },
     en: { title: 'Lumi: Mars Colony Tycoon – About the game', sections: [
@@ -19,27 +19,37 @@ export default {
       ['Events', 'Dust Storm, Crystal Hunt, Greenhouse Harvest, Meteor Shower, Sun Festival and Lost Signal. Each has its own map, managers, rewards and ranking. **The other players in the rankings are computer-controlled rivals, not real people.**'],
       ['Managers and chests', 'Manager cards come from chests. Cards have different rarities and chest contents are random.'],
       ['Earnings while away', 'Your base keeps earning after you close the game: at first for up to 2 hours at 50%. Gems can raise this to 12 hours and 100%.'],
-      ['Ads and purchases', 'There are no forced ads. Optional rewarded ads and in-app purchases are planned for release; no real ad or payment system is connected yet.'],
+      ['Ads and purchases', 'The game contains ads: full-screen ads between chapters and optional rewarded ads for extra rewards. It offers in-app purchases (gem packs).'],
       ['Status', 'The game is in development and not yet on Google Play. Screenshots are from a development build (Turkish interface) and may change.'],
     ] },
   },
   privacy: {
     tr: { title: 'Lumi: Mars Colony Tycoon – Gizlilik Politikası', sections: [
       ['Veri sorumlusu ve iletişim', 'Lumi: Mars Colony Tycoon, {{developer}} (MBO Studio adıyla faaliyet gösteren bireysel geliştirici) tarafından geliştirilir. İletişim: {{email}}'],
-      ['Özet', '**Hesap yoktur ve oyun verilerin sunucularımıza gönderilmez.** Bu metin yayın öncesi sürümü anlatır.'],
+      ['Özet', '**Hesap yoktur ve oyun verilerin bizim sunucularımıza gönderilmez.** Oyun reklam gösterir; reklam hizmeti (Google AdMob) aşağıdaki verileri toplar.'],
       ['Cihazda saklanan veriler', 'İlerlemen, ayarların, seçtiğin oyuncu adı ve simgesi yalnızca cihazında saklanır. Gerçek adını yazmak zorunda değilsin.'],
-      ['Reklam, satın alma ve analiz', 'Şu anki sürümde reklam, ödeme veya analiz yazılımı yoktur. Bunlardan biri eklenirse, eklendiği sürümle birlikte bu politika güncellenir.'],
+      ['Reklamlar', 'Reklamlar Google AdMob ile gösterilir. AdMob, reklam göstermek, ölçmek ve sahtekârlığı önlemek için reklam kimliği ve diğer cihaz kimlikleri, IP adresinden yaklaşık konum, uygulamayla etkileşimler ve teşhis/kilitlenme bilgileri toplayabilir ve paylaşır. Veriler aktarılırken şifrelenir. Ayrıntı: [Google’ın verileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites).'],
+      ['Rıza ve tercihler', 'Gerektiği ülkelerde ilk reklamdan önce rıza ekranı gösterilir; tercihini Ayarlar’daki reklam gizliliği düğmesinden değiştirebilirsin. Reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.'],
+      ['Satın alma', 'Satın almalar Google Play üzerinden yapılır; kart ve ödeme bilgilerin bize gelmez. Aynı satın almanın iki kez ödül vermemesi için yalnız işlemin şifrelenmiş özeti cihazında tutulur.'],
+      ['Yedekleme', 'Android yedeklemen açıksa oyun kaydın Google hesabındaki cihaz yedeğine dahil olabilir.'],
+      ['Yaş', 'Oyun 13 yaş ve üzeri için hazırlanmıştır.'],
+      ['Haklarım', 'KVKK ve GDPR kapsamındaki erişim, düzeltme, silme ve itiraz taleplerin için bize yazabilirsin. Reklam verileri Google tarafından işlenir.'],
       ['Sıralama', 'Sıralamalar cihazında oluşturulur; rakipler bilgisayar kontrollüdür. Adın başka oyunculara gönderilmez.'],
-      ['Verileri silme', 'Ayarlar’dan oyunu sıfırlayabilir veya uygulamayı kaldırabilirsin. Bizde silinecek bir kopya bulunmaz.'],
+      ['Verileri silme', 'Ayarlar’dan oyunu sıfırlayabilir veya uygulamayı kaldırabilirsin. Oyun kaydının bizde kopyası yoktur.'],
       ['Destek e-postası', 'Bize e-posta yazarsan adresini ve mesajını yalnızca yanıt vermek için kullanırız.'],
     ] },
     en: { title: 'Lumi: Mars Colony Tycoon – Privacy Policy', sections: [
       ['Controller and contact', 'Lumi: Mars Colony Tycoon is developed by {{developer}} (an individual developer working as MBO Studio). Contact: {{email}}'],
-      ['Summary', '**There is no account and your game data is not sent to our servers.** This text describes the pre-release version.'],
+      ['Summary', '**There is no account and your game data is not sent to our servers.** The game shows ads; the advertising service (Google AdMob) collects the data listed below.'],
       ['Data stored on your device', 'Your progress, settings and the player name and icon you choose stay on your device only. You do not need to use your real name.'],
-      ['Ads, purchases and analytics', 'The current version contains no advertising, payment or analytics software. If any of these is added, this policy is updated with the same release.'],
+      ['Ads', 'Ads are shown with Google AdMob. To deliver and measure ads and to prevent fraud, AdMob may collect and share the advertising ID and other device identifiers, approximate location derived from the IP address, app interactions, and diagnostic and crash information. Data is encrypted in transit. Details: [how Google uses data](https://policies.google.com/technologies/partner-sites).'],
+      ['Consent and choices', 'Where required, a consent screen is shown before the first ad; you can change your choice with the ad privacy button in Settings. You can reset or delete the advertising ID in Android settings.'],
+      ['Purchases', 'Purchases are made through Google Play; we never receive your card or payment details. Only a hashed record of each transaction is kept on your device so it cannot be rewarded twice.'],
+      ['Backup', 'If Android backup is on, your game save may be included in the device backup in your Google account.'],
+      ['Age', 'The game is intended for people aged 13 and over.'],
+      ['Your rights', 'You can write to us to request access, correction, deletion or to object under KVKK and GDPR. Advertising data is processed by Google.'],
       ['Rankings', 'Rankings are generated on your device and the rivals are computer-controlled. Your name is not sent to other players.'],
-      ['Deleting your data', 'Reset the game in Settings or uninstall the app. We hold no copy.'],
+      ['Deleting your data', 'Reset the game in Settings or uninstall the app. We hold no copy of your game save.'],
       ['Support e-mail', 'If you e-mail us, we use your address and message only to reply.'],
     ] },
   },
@@ -48,6 +58,7 @@ export default {
       ['Kapsam', 'Bu koşullar, {{developer}} tarafından MBO Studio adıyla geliştirilen Lumi: Mars Colony Tycoon oyunu için geçerlidir. Oyunu kullanarak koşulları kabul etmiş olursun.'],
       ['Kullanım', 'Oyun kişisel ve ticari olmayan eğlence içindir. Kopyalamak, dağıtmak veya değiştirilmiş sürümünü yayımlamak yasaktır.'],
       ['Oyun içi değerler', 'Kredi, elmas, kart ve sandıkların gerçek para değeri yoktur; nakde çevrilemez ve aktarılamaz. Sandık içerikleri rastgeledir.'],
+      ['Satın almalar ve reklamlar', 'Elmas paketleri Google Play üzerinden satılır; ödeme ve iade Google Play koşullarına tabidir. Elmas paketleri tüketilen ürünlerdir: oyun silinir veya sıfırlanırsa harcanmamış elmaslar geri yüklenemez. Oyun reklam gösterir.'],
       ['İlerleme', 'İlerleme cihazda saklanır; uygulama kaldırılırsa veya cihaz değişirse kaybolabilir.'],
       ['Sorumluluk', 'Oyun olduğu gibi sunulur. Tüketici mevzuatından doğan hakların saklıdır.'],
       ['Hukuk ve iletişim', 'Uygulanacak hukuk: {{law}}. İletişim: {{email}}'],
@@ -56,6 +67,7 @@ export default {
       ['Scope', 'These terms apply to Lumi: Mars Colony Tycoon, developed by {{developer}} as MBO Studio. By using the game you accept them.'],
       ['Use', 'The game is for personal, non-commercial entertainment. You may not copy, distribute or publish modified versions of it.'],
       ['In-game items', 'Credits, gems, cards and chests have no real-money value and cannot be cashed out or transferred. Chest contents are random.'],
+      ['Purchases and ads', 'Gem packs are sold through Google Play; payment and refunds follow Google Play terms. Gem packs are consumable: unspent gems cannot be restored if the game is uninstalled or reset. The game shows ads.'],
       ['Progress', 'Progress is stored on your device and may be lost if you uninstall the app or change devices.'],
       ['Liability', 'The game is provided as is. Your statutory consumer rights are not affected.'],
       ['Law and contact', 'Governing law: {{law}}. Contact: {{email}}'],
