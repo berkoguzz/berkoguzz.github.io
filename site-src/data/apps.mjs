@@ -25,4 +25,23 @@ export default [
       en: ['Works fully without an account, also offline', 'Shared quizzes and sync on two phones once paired', 'Your partner\'s answers stay hidden until you both finish', 'Delete your account and data from inside the app'] },
     pages: ['privacy', 'terms', 'support', 'delete-account', 'child-safety'],
   },
+  {
+    id: 'kizilliman', updated: '2026-12-28', name: 'Kızıl Liman', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
+    icon: 'assets/img/kizilliman-icon.svg', feature: null,
+    shots: [
+      ['assets/img/kizilliman-1.png', 'Ares Ovası üssü', 'Base on Ares Plain'],
+      ['assets/img/kizilliman-2.png', 'Lav Tüpleri bölümü', 'Lava Tubes chapter'],
+      ['assets/img/kizilliman-3.png', 'Olimpos Zirvesi bölümü', 'Olympus Summit chapter'],
+      ['assets/img/kizilliman-4.png', 'Sera Hasadı etkinliği', 'Greenhouse Harvest event'],
+      ['assets/img/kizilliman-5.png', 'Menajer kartları', 'Manager cards'],
+    ],
+    tagline: { tr: 'Mars’ta küçük bir üs kur, adım adım koloniye dönüştür. (İngilizce adı: Red Harbor)', en: 'Build a small base on Mars and grow it into a colony. (Red Harbor)' },
+    desc: {
+      tr: 'Dikey oynanan bir idle tycoon oyunu. Su çıkar, depola, sat; odaları kur ve yükselt, menajer ata, yeni bölümlerde büyümeye devam et. Kazancın sen yokken de bir süre birikir.',
+      en: 'A portrait-mode idle tycoon game. Drill water, store it, sell it; build and upgrade rooms, assign managers and keep growing in new chapters. Your base keeps earning for a while when you are away.' },
+    points: {
+      tr: ['Eğitim üssü ve 5 ana bölüm', '6 farklı temalı süreli etkinlik', 'Sandıklardan çıkan menajer kartları', 'İnternetsiz oynanır, hesap gerekmez', '5 dil: Türkçe, İngilizce, Almanca, Fransızca, Çince'],
+      en: ['A training base and 5 main chapters', '6 themed limited-time events', 'Manager cards from chests', 'Plays offline, no account needed', '5 languages: English, Turkish, German, French, Chinese'] },
+    pages: ['details', 'privacy', 'terms', 'support'],
+  },
 ];

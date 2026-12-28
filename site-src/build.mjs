@@ -90,6 +90,10 @@ ${body}
 </body></html>`;
 }
 
+function gallery(a, rel) {
+  return a.shots ? `<div class="shots">${a.shots.map(([src, tr, en]) => `<figure><img src="${rel}${src}" alt="${esc(tr)}" width="540" height="960" loading="lazy"><figcaption>${bi(esc(tr), esc(en))}</figcaption></figure>`).join('')}</div>` : '';
+}
+
 function appCard(a, rel) {
   const live = a.status === 'live' && a.playUrl;
   return `<article class="card app reveal" id="${a.id}">
@@ -98,6 +102,7 @@ function appCard(a, rel) {
   <p class="lead-sm">${bi(esc(a.tagline.tr), esc(a.tagline.en))}</p>
   <p>${bi(esc(a.desc.tr), esc(a.desc.en))}</p>
   <ul class="ticks">${a.points.tr.map((p, i) => `<li>${bi(esc(p), esc(a.points.en[i]))}</li>`).join('')}</ul>
+  ${gallery(a, rel)}
   ${a.feature ? `<img class="feature" src="${rel}${a.feature}" alt="${esc(a.name)}" width="1024" height="500" loading="lazy">` : ''}
   <div class="actions">${live ? `<a class="btn primary" href="${esc(a.playUrl)}" rel="noopener" target="_blank">${u('playBtn')}</a>` : `<span class="note">${u('soonNote')}</span>`}
   ${a.pages.map(p => `<a class="btn ghost" href="${a.id}/${p}.html">${u(p)}</a>`).join('')}</div>
@@ -136,12 +141,13 @@ function home() {
 
 function docPage(a, kind) {
   const c = content[a.id][kind];
-  const sections = (lang) => c[lang].sections.map(([h, b], i) => `<section class="doc-sec"><h2>${i + 1}. ${esc(h)}</h2>${md(b, lang)}</section>`).join('');
+  const sections = (lang) => c[lang].sections.map(([h, b], i) => `<section class="doc-sec"><h2>${kind === 'details' ? '' : `${i + 1}. `}${esc(h)}</h2>${md(b, lang)}</section>`).join('');
   const faq = (lang) => `<p class="lead-sm">${md(c[lang].intro, lang)}</p><h2>${UI[lang].faq}</h2>` + c[lang].faq.map(([q, an]) => `<details class="faq"><summary>${esc(q)}</summary>${md(an, lang)}</details>`).join('');
   const inner = (lang) => `<h1>${esc(c[lang].title)}</h1>${kind === 'support' ? '' : `<p class="small">${UI[lang].updated}: ${c.updated || a.updated || site.updated}</p>`}${kind === 'support' ? faq(lang) : sections(lang)}`;
   const body = `<article class="doc"><div class="wrap narrow">
   <p class="crumb"><a href="../index.html#${a.id}">← ${esc(a.name)}</a> · <img src="../${a.icon}" alt="" width="20" height="20"></p>
   ${biBlock(inner('tr'), inner('en'))}
+  ${kind === 'details' ? gallery(a, '../') : ''}
   <nav class="doc-nav" aria-label="${esc(a.name)}">${a.pages.filter(p => p !== kind).map(p => `<a class="btn ghost" href="${p}.html">${u(p)}</a>`).join('')}</nav>
 </div></article>`;
   return layout({ depth: 1, title: { tr: c.tr.title, en: c.en.title }, desc: { tr: `${a.name}: ${UI.tr[kind]}.`, en: `${a.name}: ${UI.en[kind]}.` }, path: `${a.id}/${kind}.html`, body, cls: 'docpage' });

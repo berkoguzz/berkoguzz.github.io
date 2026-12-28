@@ -48,3 +48,4 @@ body{animation:fade .5s ease both}@keyframes fade{from{opacity:0}}
 @media (max-width:640px){.nav{order:3;width:100%;margin:0;overflow-x:auto}.tools{margin-inline-start:auto}.bar{gap:6px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 @media (forced-colors:active){.btn,.card{border:1px solid CanvasText}}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 10px;margin:12px 0}.shots figure{margin:0;flex:0 0 168px;scroll-snap-align:start}.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.shots figcaption{color:var(--mut);font-size:.82rem;margin-top:6px}
