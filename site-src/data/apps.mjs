@@ -27,7 +27,7 @@ export default [
   },
   {
     id: 'kizilliman', updated: '2026-12-28', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
-    icon: 'assets/img/kizilliman-icon.svg', feature: null,
+    icon: 'assets/img/kizilliman-icon.png', feature: null,
     shots: [
       ['assets/img/kizilliman-1.png', 'Ares Ovası üssü', 'Base on Ares Plain'],
       ['assets/img/kizilliman-2.png', 'Lav Tüpleri bölümü', 'Lava Tubes chapter'],
