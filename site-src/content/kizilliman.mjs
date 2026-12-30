@@ -25,7 +25,7 @@ export default {
   },
   privacy: {
     tr: { title: 'Lumi: Mars Colony Tycoon – Gizlilik Politikası', sections: [
-      ['Veri sorumlusu ve iletişim', 'Lumi: Mars Colony Tycoon, {{developer}} (MBO Studio adıyla faaliyet gösteren bireysel geliştirici) tarafından geliştirilir. İletişim: {{email}}'],
+      ['Veri sorumlusu ve iletişim', 'Lumi: Mars Colony Tycoon, {{developer}} (All Random Apps adıyla faaliyet gösteren bireysel geliştirici) tarafından geliştirilir. İletişim: {{email}}'],
       ['Özet', '**Hesap yoktur ve oyun verilerin bizim sunucularımıza gönderilmez.** Oyun reklam gösterir; reklam hizmeti (Google AdMob) aşağıdaki verileri toplar.'],
       ['Cihazda saklanan veriler', 'İlerlemen, ayarların, seçtiğin oyuncu adı ve simgesi yalnızca cihazında saklanır. Gerçek adını yazmak zorunda değilsin.'],
       ['Reklamlar', 'Reklamlar Google AdMob ile gösterilir. AdMob, reklam göstermek, ölçmek ve sahtekârlığı önlemek için reklam kimliği ve diğer cihaz kimlikleri, IP adresinden yaklaşık konum, uygulamayla etkileşimler ve teşhis/kilitlenme bilgileri toplayabilir ve paylaşır. Veriler aktarılırken şifrelenir. Ayrıntı: [Google’ın verileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites).'],
@@ -39,7 +39,7 @@ export default {
       ['Destek e-postası', 'Bize e-posta yazarsan adresini ve mesajını yalnızca yanıt vermek için kullanırız.'],
     ] },
     en: { title: 'Lumi: Mars Colony Tycoon – Privacy Policy', sections: [
-      ['Controller and contact', 'Lumi: Mars Colony Tycoon is developed by {{developer}} (an individual developer working as MBO Studio). Contact: {{email}}'],
+      ['Controller and contact', 'Lumi: Mars Colony Tycoon is developed by {{developer}} (an individual developer working as All Random Apps). Contact: {{email}}'],
       ['Summary', '**There is no account and your game data is not sent to our servers.** The game shows ads; the advertising service (Google AdMob) collects the data listed below.'],
       ['Data stored on your device', 'Your progress, settings and the player name and icon you choose stay on your device only. You do not need to use your real name.'],
       ['Ads', 'Ads are shown with Google AdMob. To deliver and measure ads and to prevent fraud, AdMob may collect and share the advertising ID and other device identifiers, approximate location derived from the IP address, app interactions, and diagnostic and crash information. Data is encrypted in transit. Details: [how Google uses data](https://policies.google.com/technologies/partner-sites).'],
@@ -55,7 +55,7 @@ export default {
   },
   terms: {
     tr: { title: 'Lumi: Mars Colony Tycoon – Kullanım Koşulları', sections: [
-      ['Kapsam', 'Bu koşullar, {{developer}} tarafından MBO Studio adıyla geliştirilen Lumi: Mars Colony Tycoon oyunu için geçerlidir. Oyunu kullanarak koşulları kabul etmiş olursun.'],
+      ['Kapsam', 'Bu koşullar, {{developer}} tarafından All Random Apps adıyla geliştirilen Lumi: Mars Colony Tycoon oyunu için geçerlidir. Oyunu kullanarak koşulları kabul etmiş olursun.'],
       ['Kullanım', 'Oyun kişisel ve ticari olmayan eğlence içindir. Kopyalamak, dağıtmak veya değiştirilmiş sürümünü yayımlamak yasaktır.'],
       ['Oyun içi değerler', 'Kredi, elmas, kart ve sandıkların gerçek para değeri yoktur; nakde çevrilemez ve aktarılamaz. Sandık içerikleri rastgeledir.'],
       ['Satın almalar ve reklamlar', 'Oyun 16 yaş ve üzeri içindir. Elmas paketleri ve "Reklamları kaldır" Google Play üzerinden satılır; ödeme ve iade Google Play koşullarına tabidir. Elmas paketleri tüketilen ürünlerdir: oyun silinir veya sıfırlanırsa harcanmamış elmaslar geri yüklenemez. "Reklamları kaldır" kalıcıdır ve aynı Google hesabıyla geri yüklenir. Oyun, bu ürün alınmadıkça reklam gösterir.'],
@@ -64,7 +64,7 @@ export default {
       ['Hukuk ve iletişim', 'Uygulanacak hukuk: {{law}}. İletişim: {{email}}'],
     ] },
     en: { title: 'Lumi: Mars Colony Tycoon – Terms of Use', sections: [
-      ['Scope', 'These terms apply to Lumi: Mars Colony Tycoon, developed by {{developer}} as MBO Studio. By using the game you accept them.'],
+      ['Scope', 'These terms apply to Lumi: Mars Colony Tycoon, developed by {{developer}} as All Random Apps. By using the game you accept them.'],
       ['Use', 'The game is for personal, non-commercial entertainment. You may not copy, distribute or publish modified versions of it.'],
       ['In-game items', 'Credits, gems, cards and chests have no real-money value and cannot be cashed out or transferred. Chest contents are random.'],
       ['Purchases and ads', 'The game is for people aged 16 and over. Gem packs and "Remove ads" are sold through Google Play; payment and refunds follow Google Play terms. Gem packs are consumable: unspent gems cannot be restored if the game is uninstalled or reset. "Remove ads" is permanent and is restored with the same Google account. The game shows ads unless you own it.'],

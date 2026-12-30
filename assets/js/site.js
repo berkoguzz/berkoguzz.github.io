@@ -1,4 +1,4 @@
-// MBO Studio site: theme + language toggles (stored locally only) and scroll reveal. No network calls, no tracking.
+// All Random Apps site: theme + language toggles (stored locally only) and scroll reveal. No network calls, no tracking.
 (function () {
   var d = document.documentElement;
   var titles = null;

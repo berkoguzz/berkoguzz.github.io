@@ -2,8 +2,8 @@
 // null = still missing: the preview shows a visible [missing] marker and `node site-src/build.mjs --release` refuses to build.
 export default {
   url: 'https://berkoguzz.github.io',
-  name: 'MBO Studio',
-  updated: '2026-12-18',
+  name: 'All Random Apps',
+  updated: '2026-12-30',
   developerName: 'Mustafa Berk Oğuz',      // legal name of the person/company that publishes the apps
   contactEmail: 'allrandommapps@gmail.com',       // public e-mail for support, privacy and account-deletion requests
   governingLaw: { tr: 'Türkiye Cumhuriyeti', en: 'the Republic of Türkiye' },       // jurisdiction for the terms of use (e.g. country / city)

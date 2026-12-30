@@ -2,7 +2,7 @@
 export default {
   privacy: {
     tr: { title: 'Kaza Vakti – Gizlilik Politikası', sections: [
-      ['Veri sorumlusu ve iletişim', 'Kaza Vakti, {{developer}} (MBO Studio adıyla faaliyet gösteren bireysel geliştirici ve veri sorumlusu) tarafından yayımlanır. Gizlilikle ilgili sorular için: {{email}}'],
+      ['Veri sorumlusu ve iletişim', 'Kaza Vakti, {{developer}} (All Random Apps adıyla faaliyet gösteren bireysel geliştirici ve veri sorumlusu) tarafından yayımlanır. Gizlilikle ilgili sorular için: {{email}}'],
       ['Özet', 'Kaza Vakti, kaza namazı borcunu takip etmeni sağlar. **Hesap açmana gerek yoktur.** Namaz ve kaza kayıtların, geçmişin, hedeflerin ve ayarların cihazında saklanır; sunucularımıza gönderilmez. Geliştirici olarak bu kayıtlara erişemeyiz. Ücretsiz sürümde gösterilen reklamı sağlayan Google AdMob ise bazı teknik verileri kendi politikası kapsamında işleyebilir (bkz. Reklamlar).'],
       ['Cihazda saklanan veriler', 'Kaza sayaçları, günlük ve haftalık geçmiş, hedefler, tema ve dil tercihleri, seçtiğin şehir, bildirim ayarları ve (Premium için) satın alma doğrulama önbelleği cihazında durur. Uygulamayı kaldırırsan silinir. Ayarlar\'dan JSON yedeği oluşturabilirsin; yedeğin nereye kaydedileceğine veya paylaşılacağına sen karar verirsin.'],
       ['Konum (isteğe bağlı)', 'Yalnızca izin verirsen, namaz vakitlerini hesaplamak için **yaklaşık konum** (ACCESS_COARSE_LOCATION) cihazda kullanılır. Konum bilgisi sunucularımıza gönderilmez ve reklam amacıyla kullanılmaz. İzin vermek zorunda değilsin; şehri elle seçebilirsin (şehir veritabanı uygulamayla birlikte gelir ve çevrimdışı çalışır).'],
@@ -17,7 +17,7 @@ export default {
       ['Değişiklikler', 'Bu politika güncellenebilir; geçerli sürüm bu sayfada yayımlanır ve üstteki tarih değişir.'],
     ] },
     en: { title: 'Kaza Vakti – Privacy Policy', sections: [
-      ['Controller and contact', 'Kaza Vakti is published by {{developer}}, an individual developer and data controller trading under the MBO Studio brand. For privacy questions: {{email}}'],
+      ['Controller and contact', 'Kaza Vakti is published by {{developer}}, an individual developer and data controller trading under the All Random Apps brand. For privacy questions: {{email}}'],
       ['Summary', 'Kaza Vakti helps you track your missed (qada) prayers. **No account is required.** Your prayer records, history, goals and settings are stored on your device and are not sent to our servers. As the developer we cannot access these records. Google AdMob, which serves the ad in the free version, may process some technical data under its own policies (see Advertising).'],
       ['Data stored on your device', 'Prayer counters, daily and weekly history, goals, theme and language, the city you pick, notification settings and (for Premium) a purchase-verification cache stay on your device and are deleted when you uninstall the app. In Settings you can create a JSON backup; you decide where it is saved or shared.'],
       ['Location (optional)', 'Only if you allow it, **approximate location** (ACCESS_COARSE_LOCATION) is used on the device to calculate prayer times. It is not sent to our servers and not used for advertising. You do not have to allow it; you can pick a city manually (the city database ships inside the app and works offline).'],
@@ -42,7 +42,7 @@ export default {
       ['Kabul edilebilir kullanım', 'Uygulamayı tersine mühendislik, Premium kontrolünü atlatma veya hizmeti kötüye kullanma amacıyla kullanamazsın.'],
       ['Sorumluluğun sınırlandırılması', 'Uygulama "olduğu gibi" sunulur. Yasaların izin verdiği ölçüde, kullanımdan doğan dolaylı zararlardan sorumlu değiliz. Bu, zorunlu tüketici haklarını etkilemez.'],
       ['Değişiklikler', 'Koşullar güncellenebilir; geçerli sürüm bu sayfada yayımlanır.'],
-      ['İletişim ve uygulanacak hukuk', '{{developer}} (MBO Studio, {{brandnote}}) – {{email}}. Bu koşullara {{law}} hukuku uygulanır; kullanıcıların zorunlu tüketici ve veri koruma hakları saklıdır.'],
+      ['İletişim ve uygulanacak hukuk', '{{developer}} (All Random Apps, {{brandnote}}) – {{email}}. Bu koşullara {{law}} hukuku uygulanır; kullanıcıların zorunlu tüketici ve veri koruma hakları saklıdır.'],
     ] },
     en: { title: 'Kaza Vakti – Terms of Use', sections: [
       ['Acceptance', 'By using the app you accept these terms.'],
@@ -53,7 +53,7 @@ export default {
       ['Acceptable use', 'You may not reverse engineer the app, bypass the Premium check or abuse the service.'],
       ['Limitation of liability', 'The app is provided "as is". To the extent permitted by law we are not liable for indirect damages arising from use. This does not affect your mandatory consumer rights.'],
       ['Changes', 'The terms may be updated; the current version is published on this page.'],
-      ['Contact and governing law', '{{developer}} (MBO Studio, {{brandnote}}) – {{email}}. These terms are governed by the law of {{law}}; users\' mandatory consumer and data protection rights remain unaffected.'],
+      ['Contact and governing law', '{{developer}} (All Random Apps, {{brandnote}}) – {{email}}. These terms are governed by the law of {{law}}; users\' mandatory consumer and data protection rights remain unaffected.'],
     ] },
   },
   support: {

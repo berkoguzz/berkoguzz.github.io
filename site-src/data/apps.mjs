@@ -2,7 +2,7 @@
 // status: 'preparing' (not on Google Play yet) | 'live' (needs playUrl). Never mark an app 'live' before it really is.
 export default [
   {
-    id: 'kazavakti', updated: '2026-12-19', name: 'Kaza Vakti', status: 'preparing', playUrl: null, packageId: 'com.kazavakti.app',
+    id: 'kazavakti', updated: '2026-12-30', name: 'Kaza Vakti', status: 'preparing', playUrl: null, packageId: 'com.kazavakti.app',
     icon: 'assets/img/kazavakti-icon.png', feature: 'assets/img/kazavakti-feature.png',
     tagline: { tr: 'Kaza namazı borcunu sakin ve düzenli takip et.', en: 'Track your missed prayers calmly and neatly.' },
     desc: {
@@ -26,7 +26,7 @@ export default [
     pages: ['privacy', 'terms', 'support', 'delete-account', 'child-safety'],
   },
   {
-    id: 'kizilliman', updated: '2026-12-29', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
+    id: 'kizilliman', updated: '2026-12-30', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
     icon: 'assets/img/kizilliman-icon.png', feature: null,
     shots: [
       ['assets/img/kizilliman-1.png', 'Ares Ovası üssü', 'Base on Ares Plain'],

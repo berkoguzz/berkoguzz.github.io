@@ -52,7 +52,7 @@ const u = (k) => bi(UI.tr[k], UI.en[k]);
 
 function layout({ depth, title, desc, path, body, cls = '' }) {
   const rel = depth ? '../'.repeat(depth) : './';
-  const t = `${title.tr} · MBO Studio`, te = `${title.en} · MBO Studio`;
+  const t = `${title.tr} · All Random Apps`, te = `${title.en} · All Random Apps`;
   const contact = site.contactEmail ? `<a href="mailto:${esc(site.contactEmail)}">${esc(site.contactEmail)}</a>` : '<mark class="missing">[e-posta eksik / e-mail missing]</mark>';
   return `<!doctype html>
 <html lang="tr" data-lang="tr">
@@ -71,7 +71,7 @@ function layout({ depth, title, desc, path, body, cls = '' }) {
 <body class="${cls}">
 <a class="skip" href="#main">${u('skip')}</a>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="${rel}index.html" aria-label="MBO Studio"><img src="${rel}assets/img/logo.svg" alt="" width="34" height="34"><span>MBO Studio</span></a>
+  <a class="brand" href="${rel}index.html" aria-label="All Random Apps"><img src="${rel}assets/img/logo.svg" alt="" width="34" height="34"><span>All Random Apps</span></a>
   <nav class="nav" aria-label="Main"><a href="${rel}index.html#apps">${u('apps')}</a><a href="${rel}index.html#about">${u('about')}</a><a href="${rel}index.html#contact">${u('contact')}</a></nav>
   <div class="tools">
     <button class="tool" id="lang" type="button" aria-label="Language / Dil"><span data-l="tr">EN</span><span data-l="en">TR</span></button>
@@ -82,9 +82,9 @@ function layout({ depth, title, desc, path, body, cls = '' }) {
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-  <div class="foot-row"><a class="brand" href="${rel}index.html"><img src="${rel}assets/img/logo.svg" alt="" width="28" height="28"><span>MBO Studio</span></a>
+  <div class="foot-row"><a class="brand" href="${rel}index.html"><img src="${rel}assets/img/logo.svg" alt="" width="28" height="28"><span>All Random Apps</span></a>
   <nav class="foot-nav" aria-label="Legal">${apps.map(a => `<span class="fg"><b>${esc(a.name)}</b>${a.pages.map(p => `<a href="${rel}${a.id}/${p}.html">${u(p)}</a>`).join('')}</span>`).join('')}</nav></div>
-  <p class="small">© ${new Date().getFullYear()} MBO Studio — ${bi('Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; kayıtlı bir şirket değildir.', 'an individual developer brand of Mustafa Berk Oğuz; not a registered company.')} · ${contact} · ${bi('Bu site çerez, analiz veya reklam kullanmaz.', 'This site uses no cookies, analytics or ads.')}</p>
+  <p class="small">© ${new Date().getFullYear()} All Random Apps — ${bi('Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; kayıtlı bir şirket değildir.', 'an individual developer brand of Mustafa Berk Oğuz; not a registered company.')} · ${contact} · ${bi('Bu site çerez, analiz veya reklam kullanmaz.', 'This site uses no cookies, analytics or ads.')}</p>
 </div></footer>
 <script src="${rel}assets/js/site.js" defer></script>
 </body></html>`;
@@ -114,7 +114,7 @@ function home() {
   const body = `<section class="hero"><div class="wrap hero-in">
   <p class="eyebrow reveal">${bi('Bireysel geliştirici markası', 'Individual developer brand')}</p>
   <h1 class="reveal">${bi('Sade, hızlı ve <span class="grad">gizliliğe saygılı</span> mobil uygulamalar.', 'Simple, fast and <span class="grad">privacy-respecting</span> mobile apps.')}</h1>
-  <p class="lead reveal">${bi('MBO Studio, Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerinin nasıl işlendiğini şeffaf şekilde açıklıyoruz.', 'MBO Studio is the individual developer brand of Mustafa Berk Oğuz and builds small, carefully made Android apps for everyday life. We explain transparently how your data is processed.')}</p>
+  <p class="lead reveal">${bi('All Random Apps, Mustafa Berk Oğuz\'un bireysel geliştirici markasıdır; günlük hayata dokunan küçük ve özenli Android uygulamaları geliştirir. Verilerinin nasıl işlendiğini şeffaf şekilde açıklıyoruz.', 'All Random Apps is the individual developer brand of Mustafa Berk Oğuz and builds small, carefully made Android apps for everyday life. We explain transparently how your data is processed.')}</p>
   <div class="actions reveal"><a class="btn primary" href="#apps">${bi('Uygulamaları keşfet', 'Explore the apps')}</a><a class="btn ghost" href="#contact">${u('contact')}</a></div>
   <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
 </div></section>
@@ -136,7 +136,7 @@ function home() {
   <p class="reveal">${bi('Destek, gizlilik soruları, hesap silme talepleri ve iş birliği için:', 'For support, privacy questions, account-deletion requests and collaboration:')}</p>
   <p class="reveal">${mail}</p>
 </div></section>`;
-  return layout({ depth: 0, title: { tr: 'Mobil uygulamalar', en: 'Mobile apps' }, desc: { tr: 'MBO Studio: Kaza Vakti ve DuoDays gibi gizliliğe saygılı Android uygulamaları geliştiren bağımsız yazılım stüdyosu.', en: 'MBO Studio: independent software studio building privacy-respecting Android apps such as Kaza Vakti and DuoDays.' }, path: '', body });
+  return layout({ depth: 0, title: { tr: 'Mobil uygulamalar', en: 'Mobile apps' }, desc: { tr: 'All Random Apps: Kaza Vakti ve DuoDays gibi gizliliğe saygılı Android uygulamaları geliştiren bağımsız yazılım stüdyosu.', en: 'All Random Apps: independent software studio building privacy-respecting Android apps such as Kaza Vakti and DuoDays.' }, path: '', body });
 }
 
 function docPage(a, kind) {

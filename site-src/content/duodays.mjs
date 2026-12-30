@@ -3,7 +3,7 @@ export default {
   privacy: {
     updated: '2026-12-24',
     tr: { title: 'DuoDays – Gizlilik Politikası', sections: [
-      ['Yayımcı ve iletişim', 'DuoDays, {{developer}} (MBO Studio adıyla faaliyet gösteren bireysel geliştirici ve veri sorumlusu) tarafından yayımlanır. Gizlilik soruları ve veri talepleri için: {{email}} DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve MBO Studio, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
+      ['Yayımcı ve iletişim', 'DuoDays, {{developer}} (All Random Apps adıyla faaliyet gösteren bireysel geliştirici ve veri sorumlusu) tarafından yayımlanır. Gizlilik soruları ve veri talepleri için: {{email}} DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve All Random Apps, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
       ['Özet', 'DuoDays, ilişki verilerin telefonunda kalacak şekilde tasarlandı. **Hesap isteğe bağlıdır:** yalnızca partnerinle eşleşip iki telefon arasında eşitleme yapmak istersen gerekir.'],
       ['Girdiğin veriler', 'Adlar veya takma adlar, tarihler, anılar, notlar, test ve oyun cevapları, fotoğraflar ve ayarlar cihazında saklanır. Eşleşme olduktan sonra eşitlenen öğeler dışında bunları göremeyiz ve kopyalarını almayız (bkz. Hesap, eşleştirme ve eşitleme).'],
       ['Topladığımız veriler', 'Veri sorumlusu: AllRandomApps. Hesap açmazsan geliştirici olarak hiçbir şey toplamayız: içeriğin telefonunda kalır. (Ücretsiz sürümde Google AdMob, reklam göstermek için bazı verileri kendisi işler; bkz. Reklamlar.) İsteğe bağlı hesapta şunları işleriz: e-posta adresin (Google ile girersen Google hesabının e-postası), görünen ad, eşleşme durumu ve eşleşme aktifken partnerinle eşitlenen öğeler (günlük soru cevapları, görevler ve notlar, test ve oyun sonuçları, uzak mesafede iki telefondan oynanan test ve oyunlardaki cevapların (ikiniz de bitirene kadar partnerine gösterilmez), tarihler ve paylaşıldı olarak işaretlenen anılar ile fotoğrafları). Satın alma bilgisini Google Play yönetir; biz yalnızca cihazında bir paketin veya Premium\'un sahipliğini görürüz. Konum, rehber, mikrofon ya da kamera verisi toplamayız. Google ile giriş yaparsan giriş hizmetimiz, Google\'ın girişe eklediği adı ve profil fotoğrafı bağlantısını da alır ve saklar. Bize e-posta yazarsan (uygulamadaki destek düğmeleriyle de) adresini, yazdıklarını ve taslağa eklenen uygulama ve Android sürümünü alırız; bunları yanıt vermek ve bildirimler hakkında işlem yapmak için kullanırız.'],
@@ -20,7 +20,7 @@ export default {
       ['Değişiklikler', 'Uygulamalarımız değiştiğinde bu politikayı güncelleriz; geçerli sürüm bu sayfada yayımlanır ve üstteki tarih değişir.'],
     ] },
     en: { title: 'DuoDays – Privacy Policy', sections: [
-      ['Publisher and contact', 'DuoDays is published by {{developer}}, an individual developer and data controller trading under the MBO Studio brand. For privacy questions and data requests: {{email}} DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and MBO Studio are names used by Mustafa Berk Oğuz (individual developer).'],
+      ['Publisher and contact', 'DuoDays is published by {{developer}}, an individual developer and data controller trading under the All Random Apps brand. For privacy questions and data requests: {{email}} DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and All Random Apps are names used by Mustafa Berk Oğuz (individual developer).'],
       ['Summary', 'DuoDays is built so that your relationship data stays on your phone. **An account is optional:** you only need one if you want to pair with your partner and sync between two phones.'],
       ['Data you enter', 'Names or nicknames, dates, memories, notes, quiz and game answers, photos and settings are stored on your device. We cannot see them and do not receive copies, except for the items that sync once you and your partner have paired (see Account, pairing and sync).'],
       ['Data we collect', 'Controller: AllRandomApps. Without an account, we as the developer collect nothing: your content stays on your phone. (In the free version, Google AdMob processes some data on its own to show ads; see Ads.) With an optional account we process: your email address (or your Google account email if you sign in with Google), a display name, the pairing status, and the items that sync with your partner while a pairing is active (daily question answers, tasks and notes, quiz and game results, your answers in quizzes and games played on two phones in long-distance mode (not shown to your partner until you have both finished), dates, and memories marked as shared, with their photos). Purchase information is handled by Google Play; we only see whether a pack or Premium is owned on your device. We do not collect location, contacts, microphone or camera data. If you sign in with Google, our sign-in service also receives and keeps the name and profile-photo link that Google includes in the sign-in. If you email us (also from the support buttons in the app), we receive your address, what you write, and the app and Android version filled into the draft, and use them to answer you and to act on reports.'],
@@ -48,7 +48,7 @@ export default {
       ['Hesaplar ve eşleştirme', 'Çevrim içi özellikler bir hesap ve iki tarafın da onayladığı bir eşleşme gerektirir. Taraflardan biri istediği zaman eşleşmeyi sonlandırabilir veya diğerini engelleyebilir. Davet kodunu gizli tut; tanımadığın biriyle eşleşme.'],
       ['Erişilebilirlik', 'Uygulama olduğu gibi sunulur. Çevrim içi özellikler zaman zaman kullanılamayabilir; uygulama yerel verilerinle çevrim dışı çalışmaya devam eder.'],
       ['Değişiklikler', 'Bu koşulları güncelleyebiliriz; güncellemeden sonra kullanmaya devam etmek kabul anlamına gelir.'],
-      ['İletişim ve uygulanacak hukuk', '{{developer}} (MBO Studio, {{brandnote}}) – {{email}}. Bu koşullara {{law}} hukuku uygulanır; kullanıcıların zorunlu tüketici ve veri koruma hakları saklıdır. DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve MBO Studio, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
+      ['İletişim ve uygulanacak hukuk', '{{developer}} (All Random Apps, {{brandnote}}) – {{email}}. Bu koşullara {{law}} hukuku uygulanır; kullanıcıların zorunlu tüketici ve veri koruma hakları saklıdır. DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve All Random Apps, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
     ] },
     en: { title: 'DuoDays – Terms of Use', sections: [
       ['Entertainment only', 'DuoDays offers conversation cards, quizzes and games for fun. It is not therapy, counselling, a medical or psychological service, and it does not measure or predict compatibility or the future of a relationship.'],
@@ -59,13 +59,13 @@ export default {
       ['Accounts and pairing', 'Online features need an account and a pairing that both partners confirm. Either partner may end the pairing or block the other at any time. Keep your invite code private; do not pair with someone you do not know.'],
       ['Availability', 'The app is provided as is. Online features may be unavailable at times; the app keeps working offline with your local data.'],
       ['Changes', 'We may update these terms; continued use after an update means you accept them.'],
-      ['Contact and governing law', '{{developer}} (MBO Studio, {{brandnote}}) – {{email}}. These terms are governed by the law of {{law}}; users\' mandatory consumer and data protection rights remain unaffected. DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and MBO Studio are names used by Mustafa Berk Oğuz (individual developer).'],
+      ['Contact and governing law', '{{developer}} (All Random Apps, {{brandnote}}) – {{email}}. These terms are governed by the law of {{law}}; users\' mandatory consumer and data protection rights remain unaffected. DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and All Random Apps are names used by Mustafa Berk Oğuz (individual developer).'],
     ] },
   },
   'child-safety': {
     updated: '2026-12-22',
     tr: { title: 'DuoDays – Çocuk Güvenliği Standartları', sections: [
-      ['Yayıncı', 'DuoDays (com.mbostudio.duodays), AllRandomApps (MBO Studio) tarafından yayımlanır.'],
+      ['Yayıncı', 'DuoDays (com.mbostudio.duodays), AllRandomApps (All Random Apps) tarafından yayımlanır.'],
       ['Yaklaşımımız', 'DuoDays, 18 yaş ve üzeri yetişkin çiftler için tasarlanmıştır; çocuklara yönelik değildir. Çocukların cinsel istismarı ve sömürüsü (CSAE) ile çocuk cinsel istismarı materyaline (CSAM) karşı **sıfır tolerans** uygularız.'],
       ['Uygulamanın yapısı', '- Herkese açık profil, akış, kullanıcı arama, topluluk ya da yabancılarla mesajlaşma yoktur.\n- Kullanıcı yalnızca davet kodunu kendisinin paylaştığı tek bir partnerle eşleşir; eşleşme için hesap gerekir.\n- Eşitlenen fotoğraflar, notlar ve cevaplar yalnızca bu eşleşmiş çift içindir; başka kullanıcılara gösterilmez.\n- 18+ “Yakınlık” soruları varsayılan olarak kapalıdır ve yalnızca kullanıcı 18 yaşından büyük olduğunu onaylarsa açılır.'],
       ['Yasak içerik ve davranış', 'CSAE ya da CSAM içeren, yayan veya teşvik eden her türlü içerik ve davranış yasaktır. Böyle bir durum tespit edilirse ilgili hesap kalıcı olarak kapatılır ve sunucularımızdaki içerik silinir; yasanın saklanmasını zorunlu kıldığı kayıtlar korunur.'],
@@ -74,7 +74,7 @@ export default {
       ['İletişim sorumlusu', 'AllRandomApps – {{email}}'],
     ] },
     en: { title: 'DuoDays – Child Safety Standards', sections: [
-      ['Publisher', 'DuoDays (com.mbostudio.duodays) is published by AllRandomApps (MBO Studio).'],
+      ['Publisher', 'DuoDays (com.mbostudio.duodays) is published by AllRandomApps (All Random Apps).'],
       ['Our approach', 'DuoDays is designed for adult couples aged 18 and over; it is not directed at children. We have **zero tolerance** for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM).'],
       ['How the app works', '- There are no public profiles, feeds, user search, communities or messaging with strangers.\n- A user can only pair with one partner, with whom they share their own invite code; pairing requires an account.\n- Synced photos, notes and answers are for that paired couple only; they are not shown to other users.\n- The 18+ “Intimacy” questions are off by default and open only after the user confirms they are over 18.'],
       ['Prohibited content and conduct', 'Any content or behaviour that contains, spreads or encourages CSAE or CSAM is prohibited. If we identify it, the account is permanently closed and the content on our servers is deleted; records that the law requires us to keep are preserved.'],
@@ -92,7 +92,7 @@ export default {
       ['Satın aldığım paketi göremiyorum.', 'Play Store\'a satın alırken kullandığın Google hesabıyla giriş yap ve Mağaza ekranında "Satın alımları geri yükle"ye dokun. İadeler Google Play kurallarına tabidir.'],
       ['Reklam tercihimi nasıl değiştiririm?', 'Gerekli bölgelerde Profil → Reklam gizlilik seçenekleri. Premium reklamları kaldırır.'],
       ['Verilerimi / hesabımı nasıl silerim?', 'Profil → Hesap ve eşleştirme → Hesabımı sil. Uygulamaya erişemiyorsan [hesap silme sayfasına](delete-account.html) bak.'],
-      ['Yayımcı', 'DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve MBO Studio, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
+      ['Yayımcı', 'DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve All Random Apps, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
     ] },
     en: { title: 'DuoDays – Support', intro: 'Having a problem or an idea? Write to us: {{email}}. Mentioning the version line at the bottom of Profile and your Android version helps us help you faster. **Please do not send answers, memories, photos or your password; we never ask for your password.**', faq: [
       ['Do I have to create an account?', 'No. An account is only needed to pair with your partner and sync between two phones. All basic features work offline without one.'],
@@ -102,7 +102,7 @@ export default {
       ['I cannot see a pack I bought.', 'Sign in to the Play Store with the Google account you bought it with and tap "Restore purchases" on the Store screen. Refunds follow Google Play rules.'],
       ['How do I change my ad choice?', 'Where required: Profile → Ad privacy options. Premium removes ads.'],
       ['How do I delete my data / account?', 'Profile → Account and pairing → Delete my account. If you cannot access the app, see the [account deletion page](delete-account.html).'],
-      ['Publisher', 'DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and MBO Studio are names used by Mustafa Berk Oğuz (individual developer).'],
+      ['Publisher', 'DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and All Random Apps are names used by Mustafa Berk Oğuz (individual developer).'],
     ] },
   },
   'delete-account': {
@@ -113,7 +113,7 @@ export default {
       ['Neler silinir?', 'Hesabın (e-posta ve görünen ad), eşleşmen, paylaşılan günlük soru cevapların, görevler, test ve oyun sonuçların, iki telefondan oynanan test ve oyun oturumları ile cevapların, paylaşılan tarihler, paylaştığın anılar ve fotoğraflar, davet kodları ve engelleme kayıtların.'],
       ['Neler silinmez / saklanır?', '- Telefonundaki yerel kayıtlar (uygulama içinden veya kaldırarak silersin).\n- Aldığın yedek dosyaları (kendi kaydettiğin dosyalar bizde değildir).\n- Satın alma kayıtların Google Play\'dedir ve Google\'ın politikasına tabidir.\n- Eşleşme engelleme ile sonlandırılırken silinemeyen fotoğraf dosyaları (bize yazarsan sileriz).\n- Partnerinin kendi telefonundaki kopyalar partnerine aittir; eşleşme silinince sunucudaki ortak veriler kaldırılır.'],
       ['Önemli', 'Silme geri alınamaz. Anılarını saklamak istiyorsan önce **Profil → Yedekle** ile bir yedek al.'],
-      ['Yayımcı', 'DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve MBO Studio, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
+      ['Yayımcı', 'DuoDays, Google Play\'de AllRandomApps adıyla yayımlanır. AllRandomApps ve All Random Apps, Mustafa Berk Oğuz\'un (bireysel geliştirici) kullandığı adlardır.'],
     ] },
     en: { title: 'DuoDays – Account and Data Deletion', sections: [
       ['In the app (fastest)', '1. Open DuoDays and sign in.\n2. Go to **Profile → Account and pairing**.\n3. Tap **Delete my account** and confirm.\n\nIt happens immediately and cannot be undone. Your account, your pairing and all your server-side data are permanently deleted. Local records on the phone remain; delete them with **Profile → Delete all data** or by uninstalling the app.'],
@@ -121,7 +121,7 @@ export default {
       ['What is deleted?', 'Your account (e-mail and display name), your pairing, your shared daily answers, tasks, quiz and game results, the quiz and game sessions played on two phones with your answers, shared dates, the memories and photos you shared, invite codes and block records.'],
       ['What is not deleted / retained?', '- Local records on your phone (you remove them in the app or by uninstalling).\n- Backup files you saved yourself (we do not have them).\n- Purchase records live with Google Play and follow Google\'s policy.\n- Photo files that could not be removed when a pairing was ended by blocking (write to us and we will delete them).\n- Copies on your partner\'s own phone belong to your partner; when the pairing is removed the shared server data is deleted.'],
       ['Important', 'Deletion cannot be undone. If you want to keep your memories, first make a backup with **Profile → Back up**.'],
-      ['Publisher', 'DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and MBO Studio are names used by Mustafa Berk Oğuz (individual developer).'],
+      ['Publisher', 'DuoDays is published on Google Play under the developer name AllRandomApps. AllRandomApps and All Random Apps are names used by Mustafa Berk Oğuz (individual developer).'],
     ] },
   },
 };
