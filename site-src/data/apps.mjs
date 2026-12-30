@@ -26,7 +26,7 @@ export default [
     pages: ['privacy', 'terms', 'support', 'delete-account', 'child-safety'],
   },
   {
-    id: 'kizilliman', updated: '2026-12-30', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.empirethroughages',
+    id: 'kizilliman', updated: '2026-12-30', name: 'Lumi: Mars Colony Tycoon', status: 'preparing', playUrl: null, packageId: 'com.mbostudio.lumimars',
     icon: 'assets/img/kizilliman-icon.png', feature: null,
     shots: [
       ['assets/img/kizilliman-1.png', 'Ares Ovası üssü', 'Base on Ares Plain'],
